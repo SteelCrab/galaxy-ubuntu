@@ -1,0 +1,39 @@
+# Local settings, credentials, and device data
+.DS_Store
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.pub
+*.rdp
+/secrets/
+/device-data/
+/backups/
+
+# Build outputs and local tools
+/build/
+/out/
+/work-in-progress/
+*.app/
+*.o
+*.ko
+*.log
+__pycache__/
+
+# System images and firmware
+/firmware/
+/rootfs/
+*.img
+*.img.*
+*.iso
+*.bin
+*.dtb
+*.dtbo
+*.efi
+*.squashfs
+*.tar
+*.tar.*
+*.lz4
+*.pit
